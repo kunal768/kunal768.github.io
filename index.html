@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kunal Sahni · Software Engineer</title>
-  <meta name="description" content="Kunal Sahni is a software engineer in San Jose, CA who builds backend systems and AI products people can trust. Open to Software Engineer roles.">
+  <meta name="description" content="Kunal Sahni is a software engineer in San Jose, CA working on backend distributed systems and applied AI. Open to Software Engineer roles.">
   <meta name="author" content="Kunal Sahni">
   <meta name="theme-color" content="#101418" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -54,7 +54,7 @@
         <ul class="nav-links">
           <li><a href="#projects">Projects</a></li>
           <li><a href="#open-source">Open source</a></li>
-          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -73,8 +73,8 @@
         <div class="hero-copy reveal">
           <p class="status"><span class="dot" aria-hidden="true"></span>Open to Software Engineer roles</p>
           <h1>Hi, I'm Kunal.<br><span class="grad">I build software people can trust.</span></h1>
-          <p class="lede">I'm a software engineer in San Jose who builds backend systems and AI products, like agents that write code or make decisions, with plain code, tests and human approval keeping them in check.</p>
-          <p class="sub">MS in Software Engineering at San Jose State University. Previously a software engineer at Actian, Onmeta and Philips Healthcare.</p>
+          <p class="lede">I'm a software engineer in San Jose working on backend distributed systems and applied AI. I build microservices and real-time streaming systems in Go, Python, Java and Kafka, and AI workflows that plain code can check.</p>
+          <p class="sub">MS in Computer Software Engineering from San Jose State University (December 2026). Before that I built backend systems at Actian, Onmeta and Philips Healthcare.</p>
           <div class="cta">
             <a class="btn btn-primary" href="#projects">See my work <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             <a class="btn btn-ghost" href="#contact">Get in touch</a>
@@ -93,11 +93,12 @@
         <aside class="hero-card reveal" aria-label="Highlights">
           <div class="term-bar" aria-hidden="true"><span></span><span></span><span></span><em>highlights</em></div>
           <dl class="stats">
-            <div><dt>5</dt><dd>pull requests merged into DataRanger, an open source data agent</dd></div>
+            <div><dt>$50M+</dt><dd>in transaction volume through the backend services I built at Onmeta</dd></div>
+            <div><dt>5M+</dt><dd>operational events a day through my telemetry pipelines at Actian</dd></div>
             <div><dt>1.1M</dt><dd>rows moved by the Amigo demo, every chunk checked before cutover</dd></div>
-            <div><dt>90+</dt><dd>tests behind SafeNest, at about 92% coverage</dd></div>
+            <div><dt>5</dt><dd>pull requests merged into DataRanger, an open source data agent</dd></div>
           </dl>
-          <p class="stack-line"><span>Python</span><span>Go</span><span>Java</span><span>TypeScript</span><span>PostgreSQL</span><span>AWS</span></p>
+          <p class="stack-line"><span>Go</span><span>Python</span><span>Java</span><span>Kafka</span><span>PostgreSQL</span><span>AWS</span></p>
         </aside>
       </div>
     </section>
@@ -118,8 +119,8 @@
             <div class="project-body">
               <p class="kicker">Data infrastructure · AI</p>
               <h3>Amigo</h3>
-              <p>Data migrations written by an LLM and checked by plain code. New data loads into a shadow copy in chunks, every chunk is verified with row counts, hashes and invariants in SQL, loads resume after a crash, and nothing goes live until a person approves. One command runs a demo that migrates 1.1 million rows.</p>
-              <ul class="tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>React</li><li>Ollama</li></ul>
+              <p>Data migrations written by an LLM and checked by plain code. New data loads into a shadow copy in chunks, every chunk is verified with row counts, hashes and invariants in SQL, loads resume after a crash, and nothing goes live until a person approves. One command runs a demo that migrates 1.1 million rows. I also compared four models on that migration; gpt-oss-120b passed 8 of 8 dry runs and two full runs through cutover and rollback.</p>
+              <ul class="tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>React</li><li>TypeScript</li><li>Docker</li></ul>
               <p class="links"><a href="https://github.com/kunal768/amigo-migrate" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Code</a></p>
             </div>
           </article>
@@ -166,7 +167,16 @@
             </div>
           </article>
 
-          <article class="project project-text reveal">
+          <article class="project project-text project-half reveal">
+            <div class="project-body">
+              <p class="kicker">Agentic AI · Data integration</p>
+              <h3>AgenticFlow</h3>
+              <p>A reasoning engine that ingests messy, unstructured datasets and draws conclusions from them with agentic RAG over a vector database. Concurrent Go microservices take the LLM's decisions and route them to the real data endpoints.</p>
+              <ul class="tags"><li>Python</li><li>LangGraph</li><li>Go</li><li>Vector databases</li></ul>
+            </div>
+          </article>
+
+          <article class="project project-text project-half reveal">
             <div class="project-body">
               <p class="kicker">Distributed systems · Real time</p>
               <h3>Campus Marketplace</h3>
@@ -239,35 +249,75 @@
       </div>
     </section>
 
-    <section id="about" class="section">
-      <div class="container about-grid">
+    <section id="experience" class="section">
+      <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow">About</p>
-          <h2>Where I've worked and studied</h2>
-          <p class="section-sub">I like distributed systems, backend development and LLM-based applications, and I care most about software that is safe to rely on.</p>
+          <p class="eyebrow">Experience</p>
+          <h2>Where I've worked</h2>
+          <p class="section-sub">About three years of backend and distributed systems work, from fintech payments to healthcare data to infrastructure telemetry.</p>
         </header>
         <ul class="timeline reveal">
           <li>
             <span class="tl-dot" aria-hidden="true"></span>
-            <p class="tl-role">MS, Software Engineering</p>
-            <p class="tl-org"><a href="https://www.sjsu.edu" target="_blank" rel="noopener">San Jose State University</a></p>
+            <div class="job-head">
+              <div>
+                <p class="tl-org"><a href="https://www.actian.com" target="_blank" rel="noopener">Actian Corporation</a></p>
+                <p class="tl-role">Software Engineer Intern, Core Infrastructure and AI Solutions</p>
+              </div>
+              <p class="job-meta"><span>Jun 2026 to Aug 2026</span><span>Austin, TX</span></p>
+            </div>
+            <ul class="job-points"><li>Built and deployed telemetry data pipelines in Python and Go that process more than 5 million operational events a day across cloud environments.</li><li>Connected LLM agents to infrastructure logs in multi-step diagnostic workflows that flag anomalies automatically, cutting incident debugging time by 50%.</li><li>Ran batch and streaming workloads on AWS with Docker and CI/CD, so deployments were repeatable and observable.</li></ul>
           </li>
           <li>
             <span class="tl-dot" aria-hidden="true"></span>
-            <p class="tl-role">Software Engineer</p>
-            <p class="tl-org"><a href="https://www.actian.com" target="_blank" rel="noopener">Actian</a></p>
+            <div class="job-head">
+              <div>
+                <p class="tl-org"><a href="https://onmeta.in" target="_blank" rel="noopener">Onmeta</a></p>
+                <p class="tl-role">Software Engineer, Backend and Distributed Systems</p>
+              </div>
+              <p class="job-meta"><span>Oct 2022 to Oct 2024</span><span>Bangalore, India</span></p>
+            </div>
+            <ul class="job-points"><li>Built backend microservices and control plane infrastructure in Go and Java that processed more than $50M in regulated transaction volume.</li><li>Designed real-time event streaming on Apache Kafka with fault tolerance, replication and strict partitioning for concurrent streams.</li><li>Tuned data access and caching across PostgreSQL, Redis and MongoDB, cutting query latency by 25% at peak load.</li><li>Owned the design and rollout of medium to large platform features, working with product and operations.</li></ul>
           </li>
           <li>
             <span class="tl-dot" aria-hidden="true"></span>
-            <p class="tl-role">Software Engineer</p>
-            <p class="tl-org"><a href="https://onmeta.in" target="_blank" rel="noopener">Onmeta</a> <span class="muted">· Web3 payments</span></p>
+            <div class="job-head">
+              <div>
+                <p class="tl-org"><a href="https://www.philips.co.in/healthcare" target="_blank" rel="noopener">Philips Healthcare</a></p>
+                <p class="tl-role">Software Engineer, Backend Data Services</p>
+              </div>
+              <p class="job-meta"><span>Aug 2021 to Aug 2022</span><span>Bangalore, India</span></p>
+            </div>
+            <ul class="job-points"><li>Built Java and Python services that ingest and sync medical datasets, fixing multithreading bottlenecks and making retrieval 40% faster.</li></ul>
           </li>
           <li>
             <span class="tl-dot" aria-hidden="true"></span>
-            <p class="tl-role">Software Engineer</p>
-            <p class="tl-org"><a href="https://www.philips.co.in/healthcare" target="_blank" rel="noopener">Philips Healthcare</a></p>
+            <div class="job-head">
+              <div>
+                <p class="tl-org"><a href="https://www.nokia.com" target="_blank" rel="noopener">Nokia Networks</a></p>
+                <p class="tl-role">Software Engineer Intern, Internal Developer Tools</p>
+              </div>
+              <p class="job-meta"><span>Jun 2019 to Jul 2019</span><span>Bangalore, India</span></p>
+            </div>
+            <ul class="job-points"><li>Wrote Python CLI tools and integration pipelines for the factory floor that cut operational errors by 95%.</li></ul>
           </li>
         </ul>
+
+        <h3 class="sub-head reveal">Education</h3>
+        <div class="edu reveal">
+          <div class="edu-card">
+            <p class="tl-org"><a href="https://www.sjsu.edu" target="_blank" rel="noopener">San Jose State University</a></p>
+            <p class="tl-role">MS, Computer Software Engineering</p>
+            <p class="job-meta"><span>Graduated Dec 2026</span><span>San Jose, CA</span></p>
+            <p class="edu-note">GPA 3.82 / 4.0. Coursework in distributed systems, software engineering architecture and applied machine learning.</p>
+          </div>
+          <div class="edu-card">
+            <p class="tl-org"><a href="https://vit.ac.in" target="_blank" rel="noopener">Vellore Institute of Technology</a></p>
+            <p class="tl-role">BS, Computer Science</p>
+            <p class="job-meta"><span>May 2021</span><span>Vellore, India</span></p>
+            <p class="edu-note">GPA 8.87 / 10.</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -280,19 +330,19 @@
         <div class="skills">
           <div class="skill-group reveal">
             <h3>Languages</h3>
-            <ul class="chips"><li>Python</li><li>Go</li><li>Java</li><li>TypeScript</li><li>SQL</li></ul>
+            <ul class="chips"><li>Go</li><li>Python</li><li>Java</li><li>TypeScript</li><li>C++</li><li>SQL</li><li>Bash</li></ul>
           </div>
           <div class="skill-group reveal">
-            <h3>Backend and data</h3>
-            <ul class="chips"><li>FastAPI</li><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Redis</li><li>Kafka</li><li>RabbitMQ</li><li>WebSockets</li></ul>
+            <h3>Distributed systems and data</h3>
+            <ul class="chips"><li>Apache Kafka</li><li>Apache Flink</li><li>REST</li><li>gRPC</li><li>FastAPI</li><li>Microservices</li><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Redis</li><li>RabbitMQ</li></ul>
           </div>
           <div class="skill-group reveal">
-            <h3>Cloud and DevOps</h3>
-            <ul class="chips"><li>AWS</li><li>Docker</li><li>Kubernetes</li><li>Jenkins</li><li>GitHub Actions</li></ul>
+            <h3>Applied AI</h3>
+            <ul class="chips"><li>Agentic RAG</li><li>LangGraph</li><li>Vector databases</li><li>Claude and OpenAI APIs</li><li>Prompt engineering</li><li>Verification and evaluation</li></ul>
           </div>
           <div class="skill-group reveal">
-            <h3>AI and LLMs</h3>
-            <ul class="chips"><li>LLM agents</li><li>RAG</li><li>Vector search</li><li>Ollama</li><li>Model evaluation</li></ul>
+            <h3>Cloud and infrastructure</h3>
+            <ul class="chips"><li>AWS (EC2, S3, RDS)</li><li>Docker</li><li>Kubernetes</li><li>GitHub Actions</li><li>Linux</li><li>Structured logging</li><li>Telemetry</li></ul>
           </div>
           <div class="skill-group reveal">
             <h3>Frontend</h3>
