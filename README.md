@@ -9,6 +9,6 @@ Plain HTML, CSS and a little JavaScript. No build step: GitHub Pages serves the 
 - `main.js`: theme switch, scroll effects
 - `assets/img/`: project screenshots
 
-To add a résumé, put `resume.pdf` in the repo root and uncomment the Résumé button in `index.html` (search for `RESUME`).
+The résumé is `resume.pdf` in the repo root; replace that file to update it.
 
 Preview locally with `python3 -m http.server` and open http://localhost:8000.
