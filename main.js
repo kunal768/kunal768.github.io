@@ -2,10 +2,9 @@
   var root = document.documentElement;
   root.classList.add('js');
 
-  // Theme: follow the system until the visitor picks one, then remember it.
-  var mq = window.matchMedia('(prefers-color-scheme: dark)');
+  // Light is the default; the toggle switches to dark and remembers it.
   function current() {
-    return root.dataset.theme || (mq.matches ? 'dark' : 'light');
+    return root.dataset.theme === 'dark' ? 'dark' : 'light';
   }
   var toggle = document.querySelector('.theme-toggle');
   function label() {
@@ -22,7 +21,6 @@
       label();
     });
     label();
-    if (mq.addEventListener) mq.addEventListener('change', label);
   }
 
   // Nav border once the page scrolls.

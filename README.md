@@ -5,7 +5,7 @@ Source for [kunal768.github.io](https://kunal768.github.io), the personal site o
 Plain HTML, CSS and a little JavaScript. No build step: GitHub Pages serves the files as they are.
 
 - `index.html`: the page
-- `styles.css`: styles, with light and dark themes that follow the system setting
+- `styles.css`: styles, light by default with a dark theme behind the toggle
 - `main.js`: theme switch, scroll effects
 - `assets/img/`: project screenshots
 
